@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2600&amp;pause=1400&amp;color=399BE7&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Full-stack+developer;Machine+learning+projects;Exploring+system+design" alt="Full-stack developer exploring machine learning and system design">
 </p>
 <p align="center">
-  <a href="https://github.com/Rudzz-007/Rudra-Portfolio/blob/main/Rudra_Resume.pdf"><img src="https://img.shields.io/badge/Resume-475569?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Resume"></a>
+  <!-- <a href="https://github.com/Rudzz-007/Rudra-Portfolio/blob/main/Rudra_Resume.pdf"><img src="https://img.shields.io/badge/Resume-475569?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Resume"></a> -->
   <a href="https://github.com/Rudzz-007/Rudra-Portfolio"><img src="https://img.shields.io/badge/Portfolio-1167A6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/Rudzz-007?tab=repositories"><img src="https://img.shields.io/badge/Projects-0E7490?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Projects"></a>
   <a href="https://medium.com/@rudragrana007/mlops-pipeline-explained-from-model-training-to-production-dea8c6d80142"><img src="https://img.shields.io/badge/Medium-24292F?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
