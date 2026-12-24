@@ -17,7 +17,6 @@
 
 I build web apps around everyday decisions, from picking a movie with friends to finding a desk for the day. I enjoy working on both sides of a recommendation system — how the model ranks options and how the interface helps someone choose.
 
-Right now I’m studying **deep learning** and **system design**, and practicing algorithms in **C++**.
 
 ## 🛠️ Tech stack
 
