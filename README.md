@@ -38,6 +38,8 @@ I build web apps around everyday decisions, from picking a movie with friends to
 | [NexDesk](https://nex-desk-smart-workspace-management.vercel.app/) | [Source code](https://github.com/Rudzz-007/NexDesk-Smart-Workspace-Management-System) | Helps people browse workspaces by city and book desks. |
 | [Pizza Rush](https://pizza-rush-z508.onrender.com/) | [Source code](https://github.com/Rudzz-007/Pizza-Rush) | Pairs an animated pizza menu with a cart and ordering flow. |
 | [Aurelia Roasters](https://aureliaroasters.onrender.com/) | React | Lets customers browse coffee, build an order and choose dine-in or takeaway. |
+| [CoachCore](https://coachcore-e9rm.onrender.com/) 🚧 **Currently Working On** | FastAPI, PostgreSQL, ML | AI-powered fitness platform with adaptive workout plans, recovery tracking and real-time exercise form analysis. |
+| [Fluxora](https://fluxora-709g.onrender.com/) 🚧 **Currently Working On** | Kafka, Redis, PostgreSQL, ML | Dynamic e-commerce platform with personalized recommendations, real-time analytics and inventory management. |
 
 ## ✍️ Writing
 
