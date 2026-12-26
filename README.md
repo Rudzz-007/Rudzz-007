@@ -46,11 +46,11 @@ I build web apps around everyday decisions, from picking a movie with friends to
 [**MLOps Pipeline Explained — From Model Training to Production**](https://medium.com/@rudragrana007/mlops-pipeline-explained-from-model-training-to-production-dea8c6d80142)  
 A walkthrough of how a trained model reaches users and how to monitor it after deployment.
 
-## 📊 GitHub activity
+<!-- ## 📊 GitHub activity -->
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/Rudzz-007?tab=repositories"><img src="https://streak-stats.demolab.com/?user=Rudzz-007&amp;theme=radical&amp;hide_border=true&amp;border_radius=10" alt="Rudra’s GitHub contributions, current streak and longest streak"></a>
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://leetcode.com/u/Rudzz_007/"><img src="./leetcode.png" width="600" alt="Rudzz_007 on LeetCode — 212 solved, including 102 easy, 101 medium and 9 hard"></a>
